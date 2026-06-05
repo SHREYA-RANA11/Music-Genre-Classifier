@@ -1,0 +1,4 @@
+**pycache**/
+*.pyc
+temp_audio.wav
+.env
