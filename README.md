@@ -165,3 +165,10 @@ Through this project, I explored:
 
 * LinkedIn: https://www.linkedin.com/in/shreya-rana-292367324/
 * Email: [shreyarana1108@gmail.com](mailto:shreyarana1108@gmail.com)
+
+# 🎵 AI Music Genre Classifier
+
+## 🌐 Live Demo
+https://music-genre-classifier-ij3huqobjb6wzb8zg9brya.streamlit.app/
+
+Machine Learning based music genre classification system...
